@@ -1,9 +1,9 @@
 # Welcome to the diy quadcopter guide!
 *In this guide we will take you through step by step guide of making your own diy guide*
 
-### [1. Prepare the control unit](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#1-prepare-the-control-unit)
-### [2. Acquire and put together the 3D parts](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#2-acquire-and-put-together-the-3d-parts)
-### [3. Connect the motors and electronics](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#3-connect-the-motors-and-electronics)
+### [1. Prepare the control unit](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#1-prepare-the-control-unit-1)
+### [2. Acquire and put together the 3D parts](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#2-acquire-and-put-together-the-3d-parts-1)
+### [3. Connect the motors and electronics](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#3-connect-the-motors-and-electronics-1)
 
 ## 1. Prepare the control unit
 
