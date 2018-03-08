@@ -5,6 +5,22 @@
 ### [2. Acquire and put together the 3D parts](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#2-acquire-and-put-together-the-3d-parts-1)
 ### [3. Connect the motors and electronics](https://github.com/georgjr2/diy-quadcopter/wiki/Guide#3-connect-the-motors-and-electronics-1)
 
+## *Prerequisites*
+*Skills & tools*
+- Building
+- Soldering
+- 3D printer / 3D printing service available
+- Soldering iron
+
+*Materials*
+- Arduino nano
+- M3 screws
+- RC transmitter & reciever
+- ESC & brushless motors
+- Propellers
+- MPU-6050 module
+
+
 ## 1. Prepare the control unit
 
 Solder connections on perfboard / PCB according to schematics
