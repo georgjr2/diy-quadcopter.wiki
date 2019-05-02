@@ -26,7 +26,6 @@
 Solder connections on perfboard / PCB according to schematics
 
 ![*Schematics*](https://raw.githubusercontent.com/georgjr2/diy-quadcopter/master/schematic.svg?sanitize=true)
-<img src="https://raw.githubusercontent.com/georgjr2/diy-quadcopter/master/schematic.svg?sanitize=true">
 
 > *[HOW TO SOLDER](http://www.instructables.com/id/How-to-solder/)*
 
