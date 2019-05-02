@@ -25,7 +25,8 @@
 
 Solder connections on perfboard / PCB according to schematics
 
-![*Schematics*](https://www.e-guernica.net/sites/default/files/inline-images/TrafficLightWithPedestrianCrossingButton_schem-60percent.png)
+![*Schematics*t](./schematic.svg)
+<img src="./schematic.svg">
 
 > *[HOW TO SOLDER](http://www.instructables.com/id/How-to-solder/)*
 
