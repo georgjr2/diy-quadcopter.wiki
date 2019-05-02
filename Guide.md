@@ -52,3 +52,10 @@ Solder connections on perfboard / PCB according to schematics
 
 ![Drone_frame_image](https://github.com/georgjr2/diy-quadcopter/blob/master/files/images/drone-frame-opened.jpg?raw=true)
 
+
+## 4. Enjoy the flight!
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=YgXQP91KrzQ"><img src="https://img.youtube.com/vi/YgXQP91KrzQ/0.jpg" alt="DRON VIDEO"></a>
+</div>
+
